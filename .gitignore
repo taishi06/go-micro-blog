@@ -1,0 +1,5 @@
+# Do not include secrets
+.env
+
+# Do not include binary files
+go-mongo-app

@@ -1,0 +1,12 @@
+2026/06/12 16:37:49 Starting server on port 8080...
+2026/06/12 16:37:51 "GET http://localhost:8080/api/posts HTTP/1.1" from [::1]:51843 - 200 5B in 943.292µs
+2026/06/12 16:38:16 "POST http://localhost:8080/api/auth/register HTTP/1.1" from [::1]:51847 - 201 376B in 99.0535ms
+2026/06/12 16:38:16 "POST http://localhost:8080/api/posts HTTP/1.1" from [::1]:51848 - 201 214B in 20.699667ms
+2026/06/12 16:38:16 "GET http://localhost:8080/api/posts HTTP/1.1" from [::1]:51850 - 200 204B in 2.448292ms
+2026/06/12 16:38:16 "GET http://localhost:8080/api/posts/6a2bc57852f3ff3cdfb9219d HTTP/1.1" from [::1]:51851 - 200 202B in 651.5µs
+2026/06/12 16:38:16 "PUT http://localhost:8080/api/posts/6a2bc57852f3ff3cdfb9219d HTTP/1.1" from [::1]:51852 - 200 196B in 2.447333ms
+2026/06/12 16:38:16 "DELETE http://localhost:8080/api/posts/6a2bc57852f3ff3cdfb9219d HTTP/1.1" from [::1]:51853 - 204 0B in 983.958µs
+2026/06/12 16:38:57 "GET http://localhost:8080/ HTTP/1.1" from 127.0.0.1:51861 - 404 19B in 83.875µs
+2026/06/12 16:38:57 "GET http://localhost:8080/favicon.ico HTTP/1.1" from 127.0.0.1:51861 - 404 19B in 6.333µs
+2026/06/12 16:39:30 "GET http://localhost:8080/api/posts HTTP/1.1" from 127.0.0.1:51861 - 200 5B in 1.103291ms
+2026/06/12 16:39:30 "GET http://localhost:8080/favicon.ico HTTP/1.1" from 127.0.0.1:51863 - 404 19B in 22.5µs
